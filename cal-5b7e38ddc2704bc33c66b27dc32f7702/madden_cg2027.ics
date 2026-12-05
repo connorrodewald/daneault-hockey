@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//puck-tracker//cg2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Madden – Team Alberta (Canada Games)
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:cg2027-2027-02-28-ontario@puck-tracker
+DTSTAMP:20261205T135853Z
+DTSTART:20270301T000000Z
+DTEND:20270301T030000Z
+SUMMARY:Madden – Team Alberta vs Ontario (Canada Games)
+LOCATION:ExpoCité – Pavillon Guy-Lafleur\, 1988 Rue de l'Exposition\, Q
+ uébec\, QC G1L 0B7
+DESCRIPTION:Team Alberta – 2027 Canada Winter Games (men's hockey\, U16)
+ \nRound: Preliminary · Pool A\nTime (Calgary): 6:00 PM MT\nVenue: ExpoCi
+ té – Pavillon Guy-Lafleur\, 1988 Rue de l'Exposition\, Québec\, QC G1
+ L 0B7\nHost times are local Québec (America/Toronto). Converted to Ameri
+ ca/Edmonton (Alberta Time\, UTC-6 year-round).\nSource: https://cg2027.ge
+ ms.pro/Result/Event_PO_T_T.aspx?Event_GUID=bf332d05-ec87-42d9-be8d-30c338
+ 9ab020&SetLanguage=en-CA
+END:VEVENT
+BEGIN:VEVENT
+UID:cg2027-2027-03-01-british-columbia@puck-tracker
+DTSTAMP:20261205T135853Z
+DTSTART:20270301T173000Z
+DTEND:20270301T203000Z
+SUMMARY:Madden – Team Alberta vs British Columbia (Canada Games)
+LOCATION:ExpoCité – Pavillon Guy-Lafleur\, 1988 Rue de l'Exposition\, Q
+ uébec\, QC G1L 0B7
+DESCRIPTION:Team Alberta – 2027 Canada Winter Games (men's hockey\, U16)
+ \nRound: Preliminary · Pool A\nTime (Calgary): 11:30 AM MT\nVenue: ExpoC
+ ité – Pavillon Guy-Lafleur\, 1988 Rue de l'Exposition\, Québec\, QC G
+ 1L 0B7\nHost times are local Québec (America/Toronto). Converted to Amer
+ ica/Edmonton (Alberta Time\, UTC-6 year-round).\nSource: https://cg2027.g
+ ems.pro/Result/Event_PO_T_T.aspx?Event_GUID=bf332d05-ec87-42d9-be8d-30c33
+ 89ab020&SetLanguage=en-CA
+END:VEVENT
+BEGIN:VEVENT
+UID:cg2027-2027-03-02-new-brunswick@puck-tracker
+DTSTAMP:20261205T135853Z
+DTSTART:20270302T141500Z
+DTEND:20270302T171500Z
+SUMMARY:Madden – Team Alberta vs New Brunswick (Canada Games)
+LOCATION:ExpoCité – Pavillon Guy-Lafleur\, 1988 Rue de l'Exposition\, Q
+ uébec\, QC G1L 0B7
+DESCRIPTION:Team Alberta – 2027 Canada Winter Games (men's hockey\, U16)
+ \nRound: Preliminary · Pool A\nTime (Calgary): 8:15 AM MT\nVenue: ExpoCi
+ té – Pavillon Guy-Lafleur\, 1988 Rue de l'Exposition\, Québec\, QC G1
+ L 0B7\nHost times are local Québec (America/Toronto). Converted to Ameri
+ ca/Edmonton (Alberta Time\, UTC-6 year-round).\nSource: https://cg2027.ge
+ ms.pro/Result/Event_PO_T_T.aspx?Event_GUID=bf332d05-ec87-42d9-be8d-30c338
+ 9ab020&SetLanguage=en-CA
+END:VEVENT
+END:VCALENDAR
