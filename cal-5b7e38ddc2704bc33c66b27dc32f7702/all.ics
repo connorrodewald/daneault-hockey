@@ -1,0 +1,1231 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//puck-tracker//schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Daneault Hockey
+X-WR-TIMEZONE:America/Edmonton
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:529c33cc7bcba6610367@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20261213T010500Z
+DTEND:20261213T033500Z
+SUMMARY:Madden (Kelowna Rockets) vs Victoria Royals
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 7:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/watch?v=KM2mDRjW41Y\nTickets: https:
+ //selectyourtickets.evenue.net/event/KR2627/KG14
+URL:https://www.youtube.com/watch?v=KM2mDRjW41Y
+END:VEVENT
+BEGIN:VEVENT
+UID:233bb586e2529bd618f7@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20261217T020500Z
+DTEND:20261217T043500Z
+SUMMARY:Madden (Kelowna Rockets) vs Prince George Cougars
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG15
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:ce27a703d7202491498a@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20261219T020500Z
+DTEND:20261219T043500Z
+SUMMARY:Madden (Kelowna Rockets) @ Penticton Vees
+LOCATION:South Okanagan Events Centre\, Penticton\, BC
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://valle
+ yfirsttix.evenue.net/promotions/VEESSINGLE
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:5fdd6fa3f103d8d249d8@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20261220T010500Z
+DTEND:20261220T033500Z
+SUMMARY:Madden (Kelowna Rockets) vs Wenatchee Wild
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 7:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG16
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:05143ac64778c97ac6eb@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20261227T230500Z
+DTEND:20261228T013500Z
+SUMMARY:Madden (Kelowna Rockets) vs Penticton Vees
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 5:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG17
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:70f1a549e631f8a9b8b3@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20261230T020000Z
+DTEND:20261230T043000Z
+SUMMARY:Madden (Kelowna Rockets) @ Vancouver Giants
+LOCATION:Langley Events Centre\, Langley\, B.C.
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:00 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://chl.c
+ a/whl-giants/tickets/
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:3d03bc356479bbe167e0@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270101T230000Z
+DTEND:20270102T013000Z
+SUMMARY:Madden (Kelowna Rockets) @ Kamloops Blazers
+LOCATION:Sandman Centre\, Kamloops\, BC
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 5:00 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://www.t
+ icketmaster.ca/kamloops-blazers-tickets/artist/835710
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:d780833abeb1357f3f81@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270103T010500Z
+DTEND:20270103T033500Z
+SUMMARY:Madden (Kelowna Rockets) vs Victoria Royals
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 7:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG18
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:4b579a9580bb4fbf159f@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270109T020500Z
+DTEND:20270109T043500Z
+SUMMARY:Madden (Kelowna Rockets) vs Vancouver Giants
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG19
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:c4d561245b04537c0405@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270110T010500Z
+DTEND:20270110T033500Z
+SUMMARY:Madden (Kelowna Rockets) vs Prince George Cougars
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 7:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG20
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:2c32c85ad8d9a4a586b7@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270114T020500Z
+DTEND:20270114T043500Z
+SUMMARY:Madden (Kelowna Rockets) vs Everett Silvertips
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG21
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:5fed7d7b5208d0f46b50@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270116T200000Z
+DTEND:20270116T223000Z
+SUMMARY:Madden (Kelowna Rockets) @ Edmonton Oil Kings
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 2:00 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://www.t
+ icketmaster.ca/artist/1150973?venueid=140602
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:af5d969d9efa716c47b3@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270117T220000Z
+DTEND:20270118T003000Z
+SUMMARY:Madden (Kelowna Rockets) @ Calgary Hitmen
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 4:00 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://www.t
+ icketmaster.ca/calgary-hitmen-tickets/artist/833512
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:c811098e51b1fb562276@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270120T010000Z
+DTEND:20270120T033000Z
+SUMMARY:Madden (Kelowna Rockets) @ Red Deer Rebels
+LOCATION:Marchant Crane Centrium\, Red Deer
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 7:00 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://ticke
+ tsalberta.evenue.net/events/RI
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:40247280ccee876b7646@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270121T010000Z
+DTEND:20270121T033000Z
+SUMMARY:Madden (Kelowna Rockets) @ Medicine Hat Tigers
+LOCATION:Co-op Place\, Medicine Hat\, AB
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 7:00 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://buy.t
+ ixx.ca/eventperformances.asp?evt=1727
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:9642b8cc4cc0a0dc56c5@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270123T010000Z
+DTEND:20270123T033000Z
+SUMMARY:Madden (Kelowna Rockets) @ Lethbridge Hurricanes
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 7:00 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://visit
+ lethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:9dc1355346f1431b3c5b@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270130T020500Z
+DTEND:20270130T043500Z
+SUMMARY:Madden (Kelowna Rockets) vs Prince Albert Raiders
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG22
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:9f193a079382518ec462@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270131T010500Z
+DTEND:20270131T033500Z
+SUMMARY:Madden (Kelowna Rockets) vs Vancouver Giants
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 7:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG23
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:ba34f0e53208b371bcf4@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270203T020000Z
+DTEND:20270203T043000Z
+SUMMARY:Madden (Kelowna Rockets) @ Prince George Cougars
+LOCATION:CN Centre\, Prince George
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:00 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://ticke
+ tsnorth.evenue.net/events/CSG
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:3e2809d3f6ee4f993741@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270204T020000Z
+DTEND:20270204T043000Z
+SUMMARY:Madden (Kelowna Rockets) @ Prince George Cougars
+LOCATION:CN Centre\, Prince George
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:00 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://ticke
+ tsnorth.evenue.net/events/CSG
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:00c5e4844e58d888662b@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270207T010500Z
+DTEND:20270207T033500Z
+SUMMARY:Madden (Kelowna Rockets) vs Victoria Royals
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 7:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG24
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:7865163b4d2a624b69d7@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270213T020500Z
+DTEND:20270213T043500Z
+SUMMARY:Madden (Kelowna Rockets) vs Kamloops Blazers
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG25
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:4f01c97a11d2b72cc77a@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270214T020000Z
+DTEND:20270214T043000Z
+SUMMARY:Madden (Kelowna Rockets) @ Vancouver Giants
+LOCATION:Langley Events Centre\, Langley\, B.C.
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:00 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://chl.c
+ a/whl-giants/tickets/
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:6685eca226922b5addfe@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270215T210500Z
+DTEND:20270215T233500Z
+SUMMARY:Madden (Kelowna Rockets) vs Tri-City Americans
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 3:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG26
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:d03ad9360a12798dc643@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270220T020000Z
+DTEND:20270220T043000Z
+SUMMARY:Madden (Kelowna Rockets) @ Kamloops Blazers
+LOCATION:Sandman Centre\, Kamloops\, BC
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:00 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://www.t
+ icketmaster.ca/kamloops-blazers-tickets/artist/835710
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:547414bbdd39f46d393b@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270221T010500Z
+DTEND:20270221T033500Z
+SUMMARY:Madden (Kelowna Rockets) vs Kamloops Blazers
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 7:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG27
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:a425903fdf7e208cf84a@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270224T020500Z
+DTEND:20270224T043500Z
+SUMMARY:Madden (Kelowna Rockets) @ Victoria Royals
+LOCATION:Save-On-Foods Memorial Centre\, Victoria\, BC
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/VR2627/VG27
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:5578ca0c40cb9a05bae8@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270225T020500Z
+DTEND:20270225T043500Z
+SUMMARY:Madden (Kelowna Rockets) @ Victoria Royals
+LOCATION:Save-On-Foods Memorial Centre\, Victoria\, BC
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/VR2627/VG28
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:5cce1381fd1dd67599a3@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270227T020500Z
+DTEND:20270227T043500Z
+SUMMARY:Madden (Kelowna Rockets) vs Penticton Vees
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG28
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:abac66437b810c7013e3@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270228T010500Z
+DTEND:20270228T033500Z
+SUMMARY:Madden (Kelowna Rockets) @ Penticton Vees
+LOCATION:South Okanagan Events Centre\, Penticton\, BC
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 7:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://valle
+ yfirsttix.evenue.net/promotions/VEESSINGLE\nLikely away with Team Alberta
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:fe6784bd082715e2e77f@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270301T000000Z
+DTEND:20270301T023000Z
+SUMMARY:Madden (Team Alberta) vs Ontario – Preliminary · Pool A
+LOCATION:ExpoCité – Pavillon Guy-Lafleur\, 1988 Rue de l'Exposition\, Q
+ uébec\, QC G1L 0B7
+DESCRIPTION:Team Alberta – 2027 Canada Winter Games\nTime (Calgary): 6:0
+ 0 PM MT\nTickets: https://www.jeuxducanada2027.ca/en/jeux/billetterie
+END:VEVENT
+BEGIN:VEVENT
+UID:00beedda86c51634365c@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270301T173000Z
+DTEND:20270301T200000Z
+SUMMARY:Madden (Team Alberta) vs British Columbia – Preliminary · Pool 
+ A
+LOCATION:ExpoCité – Pavillon Guy-Lafleur\, 1988 Rue de l'Exposition\, Q
+ uébec\, QC G1L 0B7
+DESCRIPTION:Team Alberta – 2027 Canada Winter Games\nTime (Calgary): 11:
+ 30 AM MT\nTickets: https://www.jeuxducanada2027.ca/en/jeux/billetterie
+END:VEVENT
+BEGIN:VEVENT
+UID:d1f7d92e4a7dc7898ed8@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270302T141500Z
+DTEND:20270302T164500Z
+SUMMARY:Madden (Team Alberta) vs New Brunswick – Preliminary · Pool A
+LOCATION:ExpoCité – Pavillon Guy-Lafleur\, 1988 Rue de l'Exposition\, Q
+ uébec\, QC G1L 0B7
+DESCRIPTION:Team Alberta – 2027 Canada Winter Games\nTime (Calgary): 8:1
+ 5 AM MT\nTickets: https://www.jeuxducanada2027.ca/en/jeux/billetterie
+END:VEVENT
+BEGIN:VEVENT
+UID:621807a033bb9075cff2@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270303T020500Z
+DTEND:20270303T043500Z
+SUMMARY:Madden (Kelowna Rockets) vs Saskatoon Blades
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG29\nLikely away with Team Alberta
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:8c357ec8171f3a441a26@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270306T030500Z
+DTEND:20270306T053500Z
+SUMMARY:Madden (Kelowna Rockets) @ Tri-City Americans
+LOCATION:Toyota Center\, Tri-Cities
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 9:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://www.t
+ icketmaster.com/search?q=tri+city+americans\nLikely away with Team Albert
+ a
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:de82e4d4c7efcc674599@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270307T020500Z
+DTEND:20270307T043500Z
+SUMMARY:Madden (Kelowna Rockets) @ Tri-City Americans
+LOCATION:Toyota Center\, Tri-Cities
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://www.t
+ icketmaster.com/search?q=tri+city+americans\nLikely away with Team Albert
+ a
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:a140973951c442f86e08@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270308T000000Z
+DTEND:20270308T023000Z
+SUMMARY:Madden (Kelowna Rockets) @ Wenatchee Wild
+LOCATION:Town Toyota Center\, Wenatchee\, WA
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 6:00 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://www.s
+ howpass.com/wenatchee-wild-2026-2027-season/
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:019ed4b5c605afdd3914@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270313T020500Z
+DTEND:20270313T043500Z
+SUMMARY:Madden (Kelowna Rockets) vs Kamloops Blazers
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG30
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:9956192304fb7861c3b2@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270314T010000Z
+DTEND:20270314T033000Z
+SUMMARY:Madden (Kelowna Rockets) @ Kamloops Blazers
+LOCATION:Sandman Centre\, Kamloops\, BC
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 7:00 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://www.t
+ icketmaster.ca/kamloops-blazers-tickets/artist/835710
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:fdf6626262bee1ebaa87@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270318T020500Z
+DTEND:20270318T043500Z
+SUMMARY:Madden (Kelowna Rockets) vs Spokane Chiefs
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG31
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:0ce1714a80a7d2a8878f@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270321T010500Z
+DTEND:20270321T033500Z
+SUMMARY:Madden (Kelowna Rockets) vs Vancouver Giants
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 7:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG32
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:8cecc6836683f042d8c2@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270321T230000Z
+DTEND:20270322T013000Z
+SUMMARY:Madden (Kelowna Rockets) @ Vancouver Giants
+LOCATION:Langley Events Centre\, Langley\, B.C.
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 5:00 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://chl.c
+ a/whl-giants/tickets/
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:2936dd80f67b61f86550@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270325T020500Z
+DTEND:20270325T043500Z
+SUMMARY:Madden (Kelowna Rockets) vs Seattle Thunderbirds
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG33
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:45d6bc4e9821aeef16d3@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270327T020500Z
+DTEND:20270327T043500Z
+SUMMARY:Madden (Kelowna Rockets) @ Penticton Vees
+LOCATION:South Okanagan Events Centre\, Penticton\, BC
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 8:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://valle
+ yfirsttix.evenue.net/promotions/VEESSINGLE
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:80f9227edba00a23c6ca@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270328T010500Z
+DTEND:20270328T033500Z
+SUMMARY:Madden (Kelowna Rockets) vs Penticton Vees
+LOCATION:Prospera Place\, Kelowna
+DESCRIPTION:Kelowna Rockets – WHL\nTime (Calgary): 7:05 PM MT\nWatch: WH
+ L on YouTube https://www.youtube.com/@WHL/streams\nTickets: https://selec
+ tyourtickets.evenue.net/event/KR2627/KG34
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:f83307d81d98a5b27453@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20261213T010000Z
+DTEND:20261213T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Medicine Hat Tigers
+LOCATION:Co-op Place\, Medicine Hat\, AB
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/watch?v=BGTA_3gcz20\nTickets: 
+ https://buy.tixx.ca/eventperformances.asp?evt=1727
+URL:https://www.youtube.com/watch?v=BGTA_3gcz20
+END:VEVENT
+BEGIN:VEVENT
+UID:6763f6a5f67c5510f84b@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20261217T010000Z
+DTEND:20261217T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Swift Current Broncos
+LOCATION:InnovationPlex\, Swift Current
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /tickets.scbroncos.com/?upcoming_games=1
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:efbf13f0a6a1d3255b58@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20261219T010000Z
+DTEND:20261219T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Kamloops Blazers
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:1bacb04015a63f1d66fb@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20261227T200000Z
+DTEND:20261227T223000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Calgary Hitmen
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 2:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /www.ticketmaster.ca/calgary-hitmen-tickets/artist/833512
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:76720338656a25588e52@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20261230T010000Z
+DTEND:20261230T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Calgary Hitmen
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:ea9ba0a68e0b3c1cd938@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20261231T010000Z
+DTEND:20261231T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Medicine Hat Tigers
+LOCATION:Co-op Place\, Medicine Hat\, AB
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /buy.tixx.ca/eventperformances.asp?evt=1727
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:d988c2a57dd157f853f1@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270103T000000Z
+DTEND:20270103T023000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Medicine Hat Tigers
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 6:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:31d87751d8be40446268@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270107T010000Z
+DTEND:20270107T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Moose Jaw Warriors
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:7407492ed589042a7308@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270109T010000Z
+DTEND:20270109T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Medicine Hat Tigers
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:76415593b29534f640cd@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270114T030000Z
+DTEND:20270114T053000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Portland Winterhawks
+LOCATION:Veterans Memorial Coliseum\, Portland
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 9:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /www.ticketmaster.com/portland-winterhawks-portland-oregon-01-13-2027/eve
+ nt/0F0064FB987C71AE
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:27ed8c6985d057ce499c@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270116T030500Z
+DTEND:20270116T053500Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Seattle Thunderbirds
+LOCATION:accesso ShoWare Center\, Kent
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 9:05 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /tickets.seattlethunderbirds.com
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:69bd3a71daf9c70d6a5c@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270117T020500Z
+DTEND:20270117T043500Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Everett Silvertips
+LOCATION:Angel of the Winds Arena\, Everett\, WA
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 8:05 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /everettsilvertips.3dcartstores.com/SATURDAY-FAN-PACK-DISCOUNT-_p_2759.ht
+ ml
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:a2982a1f0b6c6ad963f3@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270123T010000Z
+DTEND:20270123T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Kelowna Rockets
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:cdd0a2828ecc1da72092@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270128T010000Z
+DTEND:20270128T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Brandon Wheat Kings
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:53d69ff441eb0c885a6c@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270131T000000Z
+DTEND:20270131T023000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Regina Pats
+LOCATION:Brandt Centre\, Regina
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 6:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /www.ticketmaster.ca/regina-pats-tickets/artist/881269?home_away=home
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:681d427f6d0ec55ff9de@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270131T220000Z
+DTEND:20270201T003000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Saskatoon Blades
+LOCATION:SaskTel Centre\, Saskatoon\, SK
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 4:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /www.ticketmaster.ca/saskatoon-blades-vs-lethbridge-hurricanes-saskatoon-
+ saskatchewan-01-31-2027/event/11006514D7335E6A
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:d6f05d93990c1ab10812@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270203T010000Z
+DTEND:20270203T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Moose Jaw Warriors
+LOCATION:Temple Gardens Centre\, Moose Jaw\, SK
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /chl.ca/whl-warriors/single-game-tickets/
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:f9a833c30391ac590c2b@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270206T010000Z
+DTEND:20270206T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Regina Pats
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:a3c0a7a2dfc8338ce5ac@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270207T000000Z
+DTEND:20270207T023000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Calgary Hitmen
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 6:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:36782242a1fcec9cef37@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270213T010000Z
+DTEND:20270213T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Saskatoon Blades
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:2173150e9177a4067933@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270214T000000Z
+DTEND:20270214T023000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Red Deer Rebels
+LOCATION:Marchant Crane Centrium\, Red Deer
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 6:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /ticketsalberta.evenue.net/events/RI
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:9689968e58384eb93e75@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270215T200000Z
+DTEND:20270215T223000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Edmonton Oil Kings
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 2:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /www.ticketmaster.ca/artist/1150973?venueid=140602
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:05c3468b987e7396b5f2@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270220T010000Z
+DTEND:20270220T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Penticton Vees
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:e0bcc94142f12c5eaff5@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270221T000000Z
+DTEND:20270221T023000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Swift Current Broncos
+LOCATION:InnovationPlex\, Swift Current
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 6:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /tickets.scbroncos.com/?upcoming_games=1
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:7e5c426cae1bf49bcb78@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270225T010000Z
+DTEND:20270225T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Edmonton Oil Kings
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:e0956ccd8dcab54de720@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270228T210000Z
+DTEND:20270228T233000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Vancouver Giants
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 3:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:8c8b1e7f7a6c4964284a@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270304T000000Z
+DTEND:20270304T023000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Brandon Wheat Kings
+LOCATION:Assiniboine Credit Union Place\, Brandon\, MB
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 6:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /www.ticketmaster.ca/brandon-wheat-kings-tickets/artist/881272?home_away=
+ home
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:5fa060396d398766fdf2@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270306T010000Z
+DTEND:20270306T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Prince Albert Raiders
+LOCATION:Art Hauser Centre\, Prince Albert
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /sasktix.evenue.net/events/PA
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:3bdff202276bb1116b4b@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270307T000000Z
+DTEND:20270307T023000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Moose Jaw Warriors
+LOCATION:Temple Gardens Centre\, Moose Jaw\, SK
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 6:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /chl.ca/whl-warriors/single-game-tickets/
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:697442be5add8f477444@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270310T010000Z
+DTEND:20270310T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Regina Pats
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:f467e68811cbfddc8a85@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270313T010000Z
+DTEND:20270313T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Prince Albert Raiders
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:4e7fead682dcbba29541@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270317T010000Z
+DTEND:20270317T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Red Deer Rebels
+LOCATION:Marchant Crane Centrium\, Red Deer
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /ticketsalberta.evenue.net/events/RI
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:3c042be8d5e357ba7602@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270318T010000Z
+DTEND:20270318T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Edmonton Oil Kings
+LOCATION:Rogers Place\, Edmonton\, AB
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /www.ticketmaster.ca/artist/1150973?venueid=140602
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:02b4e7e214be559e8aa5@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270320T010000Z
+DTEND:20270320T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Edmonton Oil Kings
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:de87aaaea64e236f0c6a@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270321T000000Z
+DTEND:20270321T023000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Calgary Hitmen
+LOCATION:Scotiabank Saddledome\, Calgary\, AB
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 6:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /www.ticketmaster.ca/calgary-hitmen-tickets/artist/833512
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:e69657881d5a52a33e2e@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270325T010000Z
+DTEND:20270325T033000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Red Deer Rebels
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 7:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:268864f97e4fe0afe6df@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270328T000000Z
+DTEND:20270328T023000Z
+SUMMARY:Easton (Lethbridge Hurricanes) vs Medicine Hat Tigers
+LOCATION:VisitLethbridge.com Arena\, Lethbridge
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 6:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /visitlethbridgearena.evenue.net/events/HS
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:a70c98eaaf55af665b0b@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270328T220000Z
+DTEND:20270329T003000Z
+SUMMARY:Easton (Lethbridge Hurricanes) @ Medicine Hat Tigers
+LOCATION:Co-op Place\, Medicine Hat\, AB
+DESCRIPTION:Lethbridge Hurricanes – WHL\nTime (Calgary): 4:00 PM MT\nWat
+ ch: WHL on YouTube https://www.youtube.com/@WHL/streams\nTickets: https:/
+ /buy.tixx.ca/eventperformances.asp?evt=1727
+URL:https://www.youtube.com/@WHL/streams
+END:VEVENT
+BEGIN:VEVENT
+UID:7776aa1b8d442ab4147f@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20261213T000000Z
+DTEND:20261213T023000Z
+SUMMARY:Ty (Merrimack College) @ University of Massachusetts
+LOCATION:Amherst\, MA
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 6:00 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:4801a67f7ac97dfffdc6@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270102T200000Z
+DTEND:20270102T223000Z
+SUMMARY:Ty (Merrimack College) @ University of Connecticut
+LOCATION:Storrs\, CT
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 2:00 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:6540a6076245ee7bee95@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270109T210000Z
+DTEND:20270109T233000Z
+SUMMARY:Ty (Merrimack College) @ University of New Hampshire
+LOCATION:Durham\, NH
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 3:00 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:c22eb456408872bdffdd@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270116T000000Z
+DTEND:20270116T023000Z
+SUMMARY:Ty (Merrimack College) @ University of Vermont
+LOCATION:Burlington\, VT
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 6:00 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:e7873efe91fe449eb0b8@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270116T220000Z
+DTEND:20270117T003000Z
+SUMMARY:Ty (Merrimack College) @ University of Vermont
+LOCATION:Burlington\, VT
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 4:00 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:3b93bb664115f6de82e0@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270123T000000Z
+DTEND:20270123T023000Z
+SUMMARY:Ty (Merrimack College) vs Northeastern University
+LOCATION:Lawler Arena\, North Andover\, Mass.
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 6:00 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:475dd9fa8ec9ed69256b@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270123T230000Z
+DTEND:20270124T013000Z
+SUMMARY:Ty (Merrimack College) vs Northeastern University
+LOCATION:Lawler Arena\, North Andover\, Mass.
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 5:00 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:d607c3ef6142b62a0ebf@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270130T000000Z
+DTEND:20270130T023000Z
+SUMMARY:Ty (Merrimack College) @ University of New Hampshire
+LOCATION:Durham\, NH
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 6:00 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:5b3bb2c7aa1e05d817de@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270131T190000Z
+DTEND:20270131T213000Z
+SUMMARY:Ty (Merrimack College) vs Dartmouth College
+LOCATION:Lawler Arena\, North Andover\, Mass.
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 1:00 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:ffb38706fa143fbf3025@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270206T001500Z
+DTEND:20270206T024500Z
+SUMMARY:Ty (Merrimack College) @ University of Massachusetts Lowell
+LOCATION:Lowell\, MA
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 6:15 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:11e1c75f543e7b81bfef@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270207T000000Z
+DTEND:20270207T023000Z
+SUMMARY:Ty (Merrimack College) vs University of Massachusetts Lowell
+LOCATION:Lawler Arena\, North Andover\, Mass.
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 6:00 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:110c519cd4b1105b42fc@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270213T000000Z
+DTEND:20270213T023000Z
+SUMMARY:Ty (Merrimack College) vs University of Maine
+LOCATION:Lawler Arena\, North Andover\, Mass.
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 6:00 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:fed65b4b7e64e3d71221@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270214T000000Z
+DTEND:20270214T023000Z
+SUMMARY:Ty (Merrimack College) vs University of Maine
+LOCATION:Lawler Arena\, North Andover\, Mass.
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 6:00 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:d421fa0579c10d6141fd@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270220T000000Z
+DTEND:20270220T023000Z
+SUMMARY:Ty (Merrimack College) vs Boston College
+LOCATION:Lawler Arena\, North Andover\, Mass.
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 6:00 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:946255e0b49125788b3f@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270221T000000Z
+DTEND:20270221T023000Z
+SUMMARY:Ty (Merrimack College) @ Boston College
+LOCATION:Chestnut Hill\, MA
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 6:00 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:861c38f08bfdee937fc8@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270228T000000Z
+DTEND:20270228T023000Z
+SUMMARY:Ty (Merrimack College) vs University of Vermont
+LOCATION:Lawler Arena\, North Andover\, Mass.
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 6:00 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+BEGIN:VEVENT
+UID:94d7c418ff6d7ab958ae@puck-tracker
+DTSTAMP:20261212T140341Z
+DTSTART:20270306T001500Z
+DTEND:20270306T024500Z
+SUMMARY:Ty (Merrimack College) @ University of Massachusetts Lowell
+LOCATION:Lowell\, MA
+DESCRIPTION:Merrimack College – NCAA\nTime (Calgary): 6:15 PM MT\nWatch:
+  ESPN+ (paid) https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-
+ 8a5c69f60702/ncaa-men-s-hockey
+URL:https://www.espn.com/watch/catalog/383aeb8b-cbb8-379f-9ef4-8a5c69f6070
+ 2/ncaa-men-s-hockey
+END:VEVENT
+END:VCALENDAR
